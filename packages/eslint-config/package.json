@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "eslint-plugin-perfectionist": "^5.14.0",
     "eslint-plugin-sonarjs": "^4.2.3",
     "eslint-plugin-tsdoc": "^0.5.4",
