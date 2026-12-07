@@ -1,6 +1,10 @@
 extends:
   - "@commitlint/config-conventional"
 rules:
+  # Disabled: rule is enabled by @commitlint/config-conventional 21+, but is missing in the commitlint bundled
+  # with wagoid/commitlint-github-action (RangeError: Found rules without implementation).
+  # Re-enable once the action ships commitlint 21+.
+  header-breaking-change: [0]
   header-max-length:
     - 1
     - always
