@@ -30,7 +30,7 @@ export type ESLEventType<EName extends ESLEventName, ETarget = unknown> =
     : ETarget extends TypedEventTarget<infer EClass>
       ? Trim<EName> extends EClass['type'] ? EClass : ESLEventType<EName>
       : Trim<EName> extends keyof ESLListenerEventMap ? ESLListenerEventMap[Trim<EName>]
-        : EName extends '' ? never : Event;
+      : EName extends '' ? never : Event;
 
 /** An extended event with a delegated event target */
 export type DelegatedEvent<EventType extends Event = Event> = EventType & {
