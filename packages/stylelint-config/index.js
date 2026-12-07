@@ -5,15 +5,20 @@ export default {
   rules: {
     // --- Stylistic overrides ---
     '@stylistic/string-quotes': 'single',
+    '@stylistic/less/string-quotes': 'single',
     '@stylistic/declaration-colon-newline-after': null,
+    '@stylistic/less/declaration-colon-newline-after': null,
     '@stylistic/max-line-length': null,
+    '@stylistic/less/max-line-length': null,
     '@stylistic/indentation': [2, {
       ignore: ['value', 'inside-parens']
     }],
 
     // --- EditorConfig overrides ---
     '@stylistic/unicode-bom': 'never',
+    '@stylistic/less/unicode-bom': 'never',
     '@stylistic/no-eol-whitespace': true,
+    '@stylistic/less/no-eol-whitespace': true,
 
     // --- Main rules ---
     // Disallow unknown at-rules
