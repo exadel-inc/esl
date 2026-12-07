@@ -146,8 +146,8 @@
       "options": {
         "commands": [
           "node ../../node_modules/typescript/bin/tsc --project tsconfig.typetest.json",
-          "node ../../node_modules/typescript-5/bin/tsc --project tsconfig.typetest.ts5.json",
-          "node ../../node_modules/typescript-7/bin/tsc --project tsconfig.typetest.ts7.json"
+          "node ../../node_modules/typescript-5/bin/tsc --project tsconfig.typetest.json --ignoreDeprecations 5.0",
+          "node ../../node_modules/typescript-7/bin/tsc --project tsconfig.typetest.json"
         ],
         "parallel": true,
         "cwd": "packages/esl"
@@ -158,8 +158,6 @@
         "{projectRoot}/src/**/*.d.ts",
         "{projectRoot}/tsconfig.json",
         "{projectRoot}/tsconfig.typetest.json",
-        "{projectRoot}/tsconfig.typetest.ts5.json",
-        "{projectRoot}/tsconfig.typetest.ts7.json",
         "{workspaceRoot}/package.json",
         "{workspaceRoot}/package-lock.json"
       ]

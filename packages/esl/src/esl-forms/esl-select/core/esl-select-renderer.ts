@@ -60,6 +60,7 @@ export class ESLSelectRenderer extends ESLBaseElement {
   /** ESLSelect owner */
   get owner(): ESLSelect | null {
     if (!this.parentElement || !this.parentElement.matches('esl-select')) return null;
+    // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion -- `matches()` does not narrow the type in older TS versions, cast is required there
     return this.parentElement as ESLSelect;
   }
 
