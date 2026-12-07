@@ -30,11 +30,11 @@
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^5.10.0",
     "eslint-plugin-perfectionist": "^5.13.0",
-    "eslint-plugin-sonarjs": "^4.2.2",
+    "eslint-plugin-sonarjs": "^4.2.3",
     "eslint-plugin-tsdoc": "^0.5.4",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "semiver": "^1.1.0",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.75.0"
   },
   "devDependencies": {
     "@types/eslint": "^9.6.1"

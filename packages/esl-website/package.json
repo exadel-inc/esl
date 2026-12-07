@@ -21,26 +21,26 @@
     "lint": "nx run esl-website:lint"
   },
   "dependencies": {
-    "@11ty/eleventy": "3.1.6",
-    "@11ty/eleventy-dev-server": "2.0.8",
+    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy-dev-server": "2.1.2",
     "@exadel/esl": "^7.0.0-beta.3",
     "@exadel/ui-playground": "^7.0.0-beta.3",
     "@juggle/resize-observer": "^3.4.0",
     "image-meta": "^0.3.1",
-    "jsdom": "^31.0.0",
+    "jsdom": "^31.0.1",
     "out-url": "^1.5.0",
     "prismjs": "^1.30.0",
     "smoothscroll-polyfill": "^0.4.4"
   },
   "devDependencies": {
     "@rsdoctor/rspack-plugin": "^1.6.5",
-    "@rspack/cli": "^2.3.1",
-    "@rspack/core": "^2.3.1",
+    "@rspack/cli": "^2.3.6",
+    "@rspack/core": "^2.3.6",
     "@types/prismjs": "^1.26.6",
     "@types/smoothscroll-polyfill": "^0.3.4",
-    "browserslist": "^4.29.5",
+    "browserslist": "^4.29.6",
     "html-minifier-terser": "^7.2.0",
     "lightningcss": "^1.33.0",
-    "ts-checker-rspack-plugin": "^1.7.2"
+    "ts-checker-rspack-plugin": "^1.9.1"
   }
 }
