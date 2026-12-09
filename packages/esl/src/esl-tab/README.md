@@ -45,10 +45,10 @@ NOTE: ESLTabs supports alignments: center (via 'center-alignment' class) and rig
         <esl-tab target="::parent(.tabs)::find(.tab-1)">Tab #1</esl-tab>
       </li>
       <li class="nav-item" role="presentation">
-        <esl-tab target="::parent(.tabs)::find(.tab-1)">Tab #2</esl-tab>
+        <esl-tab target="::parent(.tabs)::find(.tab-2)">Tab #2</esl-tab>
       </li>
       <li class="nav-item" role="presentation">
-        <esl-tab target="::parent(.tabs)::find(.tab-1)">Tab #3</esl-tab>
+        <esl-tab target="::parent(.tabs)::find(.tab-3)">Tab #3</esl-tab>
       </li>
     </ul>
 
