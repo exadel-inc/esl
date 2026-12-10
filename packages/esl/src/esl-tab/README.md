@@ -41,14 +41,14 @@ NOTE: ESLTabs supports alignments: center (via 'center-alignment' class) and rig
     <div class="arrow-prev" data-tab-direction="left"><span class="icon-arrow-prev"></span></div>
 
     <ul class="esl-tab-container" role="tablist">
-      <li>
+      <li role="presentation">
         <esl-tab target="::parent(.tabs)::find(.tab-1)">Tab #1</esl-tab>
       </li>
-      <li class="nav-item">
-        <esl-tab target="::parent(.tabs)::find(.tab-1)">Tab #2</esl-tab>
+      <li class="nav-item" role="presentation">
+        <esl-tab target="::parent(.tabs)::find(.tab-2)">Tab #2</esl-tab>
       </li>
-      <li class="nav-item">
-        <esl-tab target="::parent(.tabs)::find(.tab-1)">Tab #3</esl-tab>
+      <li class="nav-item" role="presentation">
+        <esl-tab target="::parent(.tabs)::find(.tab-3)">Tab #3</esl-tab>
       </li>
     </ul>
 
