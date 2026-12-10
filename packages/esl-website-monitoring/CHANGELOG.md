@@ -1,3 +1,7 @@
+## 7.0.0-beta.5 (2026-12-10)
+
+This was a version bump only for esl-website-monitoring to align it with other projects, there were no code changes.
+
 ## 7.0.0-beta.4 (2026-12-07)
 
 ### 💅 Refactors
