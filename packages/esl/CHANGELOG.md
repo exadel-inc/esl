@@ -1,3 +1,10 @@
+## 7.0.0-beta.5 (2026-12-10)
+
+### 🚀 Features
+
+- **esl-tab:** update page examples with correct a11y roles ([3ccbe26bb](https://github.com/exadel-inc/esl/commit/3ccbe26bb))
+- **esl-tab:** update examples with correct a11y roles ([034315cef](https://github.com/exadel-inc/esl/commit/034315cef))
+
 ## 7.0.0-beta.4 (2026-12-07)
 
 ### 🩹 Fixes
